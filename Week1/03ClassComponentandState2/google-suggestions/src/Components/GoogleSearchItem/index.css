@@ -1,0 +1,20 @@
+.list-item{
+    list-style-type:none;
+    padding:3px;
+    display:flex;
+    /* width:150px; */
+    justify-content: space-between;
+    font-size:12px;
+    margin-top:0px;
+
+}
+
+.arrow-img{
+    width:10px;
+    height:10px;
+}.arrow-button {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}

@@ -1,0 +1,32 @@
+.todo-item{
+    list-style-type:none;
+     display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    gap:10px;
+    }
+.delete-btn{
+    color: #ff0b37;
+    border:1px solid  #ff0b37;
+    background-color: white;
+    border-radius:4px;
+    font-size:13px;
+    cursor: pointer;
+}
+@media screen and (max-width: 768px) {
+    .todo-section {
+        padding: 12px;
+    }
+
+    .todo-heading {
+        font-size: 18px;
+    }
+
+    .delete-btn {
+        width: 80px;
+        font-size: 12px;
+    }
+    .todo-text{
+        font-size:13px;
+    }
+}

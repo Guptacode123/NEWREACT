@@ -1,0 +1,30 @@
+
+
+.Mango-container img{
+    width:100px;
+    height:100px;
+}
+.button{
+    border-radius: 4px;
+    border:none;
+    background-color: rgb(57, 122, 241);
+    color:white;
+    padding:6px;
+    width:100px;
+}
+.Mango-container{
+    display: flex;
+    flex-direction: column;
+}
+.Fruit-button div{
+    display:flex;
+    flex-direction: row;
+    gap:20px;
+
+}
+.Card-container{
+    padding:20px;
+    background-color: white;
+    margin:20px;
+    height:70%;
+}

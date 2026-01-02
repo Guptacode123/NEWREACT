@@ -1,0 +1,91 @@
+.cash-withdrawl-container{
+  background-color:white;
+    height: 100%;
+    width:100%;
+    padding:16px;
+}
+.card-container{
+    background-color:  #150b3e;
+    display: flex;
+    flex-direction: column;
+    padding:4px;
+    margin:20px;
+    justify-content: center;
+    align-items: center;
+    border-radius:8px;
+    max-width: 200px;
+    box-shadow:0px 4px 16px rgba(0,0,0,0.2);
+}
+
+
+
+.user-details{
+    display:flex;
+    flex-direction:row;
+    justify-content: flex-start;
+    gap:20px;
+    align-items: center;
+    margin-bottom:10px;
+}
+.user-profile{
+    background-color: #c7d2fe;
+    border-radius:24px;
+    color: #7c3aed;
+    padding:4px 12px;
+    text-align: center;
+}
+.user-name{
+    color:#d4d2db;
+    font-size:18px;
+    font-family:'Roboto';
+    font-weight:500;
+
+}
+
+.balance-heading{
+    color: #382f5a;
+    font-size:15px;
+}
+.balance-details{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    gap:20px;
+    /* align-items: center; */
+    margin-bottom:10px;
+}
+
+
+.baance-account-container{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: flex-end;
+    font-size:12px;
+    gap:0px;
+}
+.balance-amount{
+    font-size: 10px;
+    color: #d4d2db;
+}
+.in-rupees{
+    font-size: 10px;
+    color:#382f5a;
+}
+.denominations-list{
+ padding-left: 0px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+@media screen and (max-width:768px){
+    .card-container{
+       width:70%;
+        margin:auto;
+    }
+    .user-name{
+        font-size:10px;
+    }
+    
+}

@@ -1,0 +1,13 @@
+.App {
+  background-image: linear-gradient( #fa7257,#fc63a7,#dd1264);
+  height: 100vh;
+  width:70%;
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.App h1{
+  color:white;
+  font-size:18px
+}

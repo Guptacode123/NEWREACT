@@ -1,0 +1,46 @@
+.simple-todo-container{
+    background-color:  #ffc2a0;
+    height: 100%;
+    width:100%;
+    padding:16px;
+    
+
+}
+.todo-section{
+    background-color: white;
+    border-radius: 8px;
+    padding:20px;
+     max-width: 600px;
+    box-shadow:0px 4px 16px rgba(0,0,0,0.2);
+}
+@media screen and (max-width:768px){
+    .simple-todo-container{
+        width:70%;
+        margin:auto;
+    }
+    .todo-section{
+    background-color: white;
+    border-radius: 8px;
+    padding:4px;
+}
+    .todo-heading{
+        font-size:10px;
+        font-style: normal;
+    }
+}
+.todo-heading{
+    font-size:24px;
+    font-weight:bold;
+    font-family : 'Roboto';
+    margin-bottom:15px;
+    text-align: center;
+    
+}
+.todo-list-container{
+    list-style-type:none;
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    gap:20px;
+    padding:0;
+}

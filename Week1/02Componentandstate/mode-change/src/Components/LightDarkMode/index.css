@@ -1,0 +1,21 @@
+.dark{
+    background-color: black;
+
+}
+.light{
+    background-color: white;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height:200px;
+
+}
+.dark1{
+    color:white
+}
+.light1{
+    color:black
+}
